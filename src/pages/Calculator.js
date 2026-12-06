@@ -125,7 +125,7 @@ function Calculator() {
           </div>
         </div>
         <div className="empty-state">
-          <FileJson size={32} />
+
           <h3>Žádné filamenty v inventáři</h3>
           <p>Přidej filamenty na stránce <strong>Filamenty</strong>, abys mohl používat kalkulačku.</p>
         </div>
