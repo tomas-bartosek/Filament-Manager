@@ -78,7 +78,7 @@
 
 ```bash
 # Naklonování repozitáře
-git clone https://github.com/your-username/filament-manager.git
+git clone https://github.com/tomas-bartosek/filament-manager.git
 cd filament-manager
 
 # Instalace závislostí
